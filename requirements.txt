@@ -1,0 +1,9 @@
+# Install a torch build matching the GPU first (CUDA): https://pytorch.org
+torch>=2.2
+transformers>=4.46      # LLaVA + Qwen2-VL conditional-generation classes
+peft>=0.11
+pillow>=10.0
+accelerate>=0.30
+numpy>=1.26
+# qwen2-vl image preprocessing helper
+qwen-vl-utils
